@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 20px;
+}
+.calculator-card {
+  background-color: white;
+  max-width: 500px; 
+  margin: 0 auto;   
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+h1, h2 {
+  color: #13403f;
+}
+input[type="number"] {
+  width: 100%;      
+  padding: 10px;
+  margin-top: 5px;
+  border: 2px solid #185e5b;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+button {
+  background-color: #60da2f;
+  color: #133040;
+  width: 100%;     
+  padding: 15px;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+}
+button:hover {
+  background-color: #c5c82a; 
+}
+.result-side {
+  background-color: #133040;
+  color: white;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+#monthly-result, #total-result {
+  color: #ff06b873; 
+  font-size: 1.5em;
+}
